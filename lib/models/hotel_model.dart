@@ -18,15 +18,17 @@ class Hotel {
 
 final List<Hotel> dummyHotels = [
   Hotel(
-    imageUrl: 'https://placehold.co/100x100/E0E0E0/9E9E9E?text=Hotel',
-    name: 'JW Marriot Hotel',
+    imageUrl:
+        'https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80',
+    name: 'JW Marriott Hotel',
     isOngoing: true,
     nights: 2,
     dateRange: '20 Jan - 22 Jan 2025',
     location: 'Singapore, Bali Indonesia',
   ),
   Hotel(
-    imageUrl: 'https://placehold.co/100x100/E0E0E0/9E9E9E?text=Hotel',
+    imageUrl:
+        'https://images.unsplash.com/photo-1501117716987-c8e2aeea0b7a?auto=format&fit=crop&w=800&q=80',
     name: 'Wilson Resort',
     isOngoing: false,
     nights: 5,
@@ -34,7 +36,8 @@ final List<Hotel> dummyHotels = [
     location: 'El-Nido, Palawan',
   ),
   Hotel(
-    imageUrl: 'https://placehold.co/100x100/E0E0E0/9E9E9E?text=Hotel',
+    imageUrl:
+        'https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=800&q=80',
     name: 'El-Nido Resort',
     isOngoing: false,
     nights: 7,

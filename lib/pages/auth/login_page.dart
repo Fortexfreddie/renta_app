@@ -3,6 +3,7 @@ import 'package:renta_app/widgets/custom_button.dart';
 import 'package:renta_app/widgets/custom_textfield.dart';
 import 'signup_page.dart';
 import 'package:renta_app/pages/home_page.dart';
+import 'package:renta_app/pages/bookings-page.dart';
 
 
 class LoginPage extends StatefulWidget {
@@ -77,7 +78,7 @@ class _LoginPageState extends State<LoginPage> {
                       Navigator.push(
                         context,
                         MaterialPageRoute(
-                          builder: (context) => const HomePage(),
+                          builder: (context) => const BookingsPage(),
                         ),
                       );
                     },
