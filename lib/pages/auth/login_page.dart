@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:renta_app/widgets/custom_button.dart';
 import 'package:renta_app/widgets/custom_textfield.dart';
 import 'signup_page.dart';
+import 'package:renta_app/pages/home_page.dart';
 
 
 class LoginPage extends StatefulWidget {
@@ -73,7 +74,12 @@ class _LoginPageState extends State<LoginPage> {
                   CustomButton(
                     text: "Login",
                     onPressed: () {
-                      // Handle login logic here
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => const HomePage(),
+                        ),
+                      );
                     },
                   ),
 
